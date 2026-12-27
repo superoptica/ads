@@ -3,7 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mirada Súper Óptica</title>
+<title>Súper Óptica Medellín · Exámen visual y lentes con crédito</title>
+<meta name="description" content="Súper Óptica ayuda a personas en Medellín a ver y verse mejor: exámen visual con expertos, lentes modernos y crédito fácil. Agenda tu cita en 1 clic.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://superoptica.net/">
+
+<meta property="og:type" content="business.business">
+<meta property="og:site_name" content="Súper Óptica">
+<meta property="og:title" content="Súper Óptica Medellín · Exámen visual y lentes con crédito">
+<meta property="og:description" content="Ayudamos a personas en Medellín a ver y verse mejor: exámen visual con expertos, lentes modernos y crédito fácil. Agenda tu cita en 1 clic.">
+<meta property="og:url" content="https://superoptica.net/">
+<meta property="og:locale" content="es_CO">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Súper Óptica Medellín · Exámen visual y lentes con crédito">
+<meta name="twitter:description" content="Exámen visual con expertos, lentes modernos y crédito fácil. Agenda tu cita en 1 clic.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Optometrist",
+  "name": "Súper Óptica",
+  "url": "https://superoptica.net/",
+  "description": "Centro de salud visual en Medellín: exámen visual con optómetras certificados, monturas modernas y crédito fácil para tus lentes.",
+  "areaServed": {
+    "@type": "City",
+    "name": "Medellín"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Medellín",
+    "addressCountry": "CO"
+  },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Exámen visual" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Lentes y monturas" } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué incluye el exámen visual en Súper Óptica?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Una valoración completa con equipos computarizados y un optómetra certificado, que determina tu fórmula exacta y revisa la salud general de tus ojos." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pagar mis lentes a crédito?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, Súper Óptica ofrece crédito fácil para que puedas llevarte tus lentes el mismo día y pagarlos en cuotas." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo agendo una cita en Súper Óptica?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Puedes agendar tu cita en un clic desde esta página; eliges el horario que te quede mejor y un optómetra te atiende en el centro visual." }
+    }
+  ]
+}
+</script>
 <style>
 /* layout: vertical stack of full-bleed bands, each with a centered 1180px content column; hero uses a soft radial wash, pillar cards sit on a 4-col grid that collapses to 1 col on phone, live-sessions use a horizontal card row that becomes a stack */
 :root{
@@ -100,7 +160,10 @@ nav{
   border:1.5px solid var(--line); padding:13px 24px; border-radius:12px;
   font-weight:700; font-size:15.5px; text-decoration:none; color:var(--navy);
 }
-.hero-note{margin-top:16px; font-size:13px; color:var(--fg-soft);}
+.hero-note{margin-top:16px; font-size:13px; color:var(--fg-soft); font-weight:700; color:var(--navy);}
+.hero-points{list-style:none; margin:22px 0 0; padding:0; display:flex; flex-direction:column; gap:10px;}
+.hero-points li{display:flex; align-items:center; gap:10px; font-size:16px; font-weight:600; color:var(--ink);}
+.hero-points .emoji{font-size:19px; line-height:1;}
 
 .hero-card{
   background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:26px;
@@ -200,6 +263,12 @@ blockquote{font-family:'Baloo 2',sans-serif; font-size:clamp(20px,3vw,28px); col
 footer{border-top:1px solid var(--line); padding-block:32px;}
 .foot-inner{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap;}
 .foot-inner p{font-size:13px;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:flex; flex-direction:column; gap:14px; max-width:760px;}
+.faq-item{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:20px 22px;}
+.faq-item h3{font-size:16.5px;}
+.faq-item p{font-size:14.5px; margin-top:8px;}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
@@ -208,27 +277,30 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
 
 <nav>
   <div class="nav-inner">
-    <div class="logo">súper<span>óptica</span> · mirada</div>
+    <div class="logo">súper<span>óptica</span></div>
     <div class="nav-links">
-      <a href="#pilares">Aprende</a>
-      <a href="#en-vivo">En vivo</a>
       <a href="#porque">Por qué</a>
+      <a href="#en-vivo">En vivo</a>
+      <a href="#preguntas">Preguntas</a>
     </div>
-    <a class="nav-cta" href="#examen">Agenda una consulta</a>
+    <a class="nav-cta" href="#examen">Agenda tu cita</a>
   </div>
 </nav>
 
 <section class="band hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Centro de aprendizaje visual · Súper Óptica</span>
-      <h1>Tenemos los equipos más precisos de la ciudad para medir tu visión.</h1>
-      <p class="lead">Tecnología de diagnóstico de última generación y optómetras certificados. Antes de agendar, aquí te explicamos qué mide cada examen y por qué importa &mdash; sin tecnicismos.</p>
+      <span class="eyebrow">Súper Óptica · Medellín</span>
+      <h1>Ayudamos a personas en Medellín a ver y verse mejor.</h1>
+      <ul class="hero-points">
+        <li><span class="emoji">👩🏼‍⚕️</span> Exámen visual con expertos</li>
+        <li><span class="emoji">🕶️</span> Lentes modernos con crédito fácil</li>
+      </ul>
       <div class="hero-ctas">
-        <a class="btn-primary" href="#examen">Agenda una consulta &rarr;</a>
-        <a class="btn-ghost" href="#pilares">Explorar contenido</a>
+        <a class="btn-primary" href="#examen">Agenda tu cita &rarr;</a>
+        <a class="btn-ghost" href="#porque">Ver por qué</a>
       </div>
-      <p class="hero-note">Sin presión: si prefieres informarte primero, aquí seguimos.</p>
+      <p class="hero-note">👇🏼 Agenda tu cita en 1 clic.</p>
     </div>
     <div class="hero-card">
       <span class="tag">Artículo de la semana</span>
@@ -239,6 +311,24 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
         <div class="hero-mini"><b>Salud visual</b><span>categoría</span></div>
         <div class="hero-mini"><b>Nuevo</b><span>esta semana</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="porque">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">¿Por qué agendar con nosotros?</span>
+      <h2>La mejor tecnología de Medellín para medir tu visión.</h2>
+      <p>No es solo una fórmula en un papel: es un diagnóstico completo, hecho con equipos computarizados y revisado por un optómetra certificado.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><span class="why-num">01</span><div><h3>Diagnóstico computarizado</h3><p>Equipos de última generación miden tu fórmula con precisión milimétrica, no a ojo.</p></div></div>
+      <div class="why-card"><span class="why-num">02</span><div><h3>Optómetras certificados</h3><p>Cada examen lo hace un profesional de la salud visual, no un vendedor de gafas.</p></div></div>
+      <div class="why-card"><span class="why-num">03</span><div><h3>Crédito fácil</h3><p>Llévate tus lentes nuevos el mismo día y págalos en cuotas, sin vueltas.</p></div></div>
+      <div class="why-card"><span class="why-num">04</span><div><h3>Resultados claros</h3><p>Te explicamos tu fórmula y tus opciones en palabras simples, sin tecnicismos.</p></div></div>
+      <div class="why-card"><span class="why-num">05</span><div><h3>Monturas modernas</h3><p>Moda y salud visual en un mismo lugar, con diseños para cada estilo.</p></div></div>
+      <div class="why-card"><span class="why-num">06</span><div><h3>Agenda en 1 clic</h3><p>Eliges día y hora desde aquí mismo, sin llamadas ni filas.</p></div></div>
     </div>
   </div>
 </section>
@@ -307,19 +397,19 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
         <div class="when"><span class="live-dot"></span> JUE 8 ENE · 6:00 PM</div>
         <h3>Nueva colección verano: cómo elegimos cada montura</h3>
         <p>Detrás de cámaras de la selección de la nueva colección y cómo combinarla con tu rostro y tu estilo de vida.</p>
-        <div class="host"><div class="host-avatar">LM</div> Con Laura, asesora de estilo visual</div>
+        <div class="host"><div class="host-avatar">AE</div> Con nuestra asesora de estilo visual</div>
       </div>
       <div class="live-card">
         <div class="when"><span class="live-dot"></span> MAR 20 ENE · 7:00 PM</div>
         <h3>Examen visual en vivo: así se hace, paso a paso</h3>
         <p>Mostramos un examen real de principio a fin para que sepas exactamente qué esperar la primera vez.</p>
-        <div class="host"><div class="host-avatar">DR</div> Con Daniel, optómetra</div>
+        <div class="host"><div class="host-avatar">OP</div> Con nuestro equipo de optometría</div>
       </div>
       <div class="live-card">
         <div class="when"><span class="live-dot"></span> JUE 5 FEB · 6:30 PM</div>
         <h3>Lentes de contacto para principiantes</h3>
         <p>Resolvemos en vivo las dudas más comunes: higiene, adaptación y cómo saber si son para ti.</p>
-        <div class="host"><div class="host-avatar">VC</div> Con Valentina, contactóloga</div>
+        <div class="host"><div class="host-avatar">CT</div> Con nuestra especialista en contactología</div>
       </div>
     </div>
     <div class="live-foot">
@@ -329,20 +419,29 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
   </div>
 </section>
 
-<section class="band" id="porque">
+<section class="band" id="preguntas">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Por qué este espacio existe</span>
-      <h2>Preferimos que entiendas antes de que compres.</h2>
-      <p>Creemos que una buena decisión visual empieza con buena información, no con una oferta.</p>
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que la gente nos pregunta antes de agendar.</h2>
     </div>
-    <div class="why-grid">
-      <div class="why-card"><span class="why-num">01</span><div><h3>Cercanos</h3><p>Respondemos como lo haría un amigo que sabe del tema, no un vendedor.</p></div></div>
-      <div class="why-card"><span class="why-num">02</span><div><h3>Claros</h3><p>Nada de tecnicismos innecesarios: explicamos para que decidas con calma.</p></div></div>
-      <div class="why-card"><span class="why-num">03</span><div><h3>Profesionales</h3><p>Cada contenido pasa por nuestro equipo de optometría antes de publicarse.</p></div></div>
-      <div class="why-card"><span class="why-num">04</span><div><h3>Constantes</h3><p>Nuevo contenido cada semana, nuevas clases en vivo cada mes.</p></div></div>
-      <div class="why-card"><span class="why-num">05</span><div><h3>Sin presión</h3><p>Puedes quedarte solo a leer. El examen lo agendas cuando tú quieras.</p></div></div>
-      <div class="why-card"><span class="why-num">06</span><div><h3>Con estilo</h3><p>Salud visual y moda caben en la misma conversación.</p></div></div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>¿Qué incluye el exámen visual en Súper Óptica?</h3>
+        <p>Una valoración completa con equipos computarizados y un optómetra certificado, que determina tu fórmula exacta y revisa la salud general de tus ojos.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Puedo pagar mis lentes a crédito?</h3>
+        <p>Sí. Ofrecemos crédito fácil para que puedas llevarte tus lentes el mismo día y pagarlos en cuotas.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Cómo agendo una cita?</h3>
+        <p>Desde esta misma página, en un clic: eliges el horario que te quede mejor y un optómetra te atiende en el centro visual.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Dónde queda Súper Óptica en Medellín?</h3>
+        <p>Te confirmamos la dirección exacta y cómo llegar al agendar tu cita.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -358,12 +457,12 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
 <section class="band" id="examen">
   <div class="final-band band">
     <div class="wrap">
-      <span class="eyebrow" style="color:#9CC7EA;">¿Ya sabes lo que necesitas?</span>
-      <h2>Agenda una consulta con Súper Óptica.</h2>
-      <p>Sin filas ni vueltas: eliges día y hora, y un optómetra te atiende con calma, usando los equipos de diagnóstico más precisos de la ciudad. Lo demás &mdash; montura, fórmula, estilo &mdash; lo resolvemos juntos ese mismo día.</p>
+      <span class="eyebrow" style="color:#9CC7EA;">👇🏼 Agenda tu cita en 1 clic</span>
+      <h2>Ver y verse mejor empieza con una cita.</h2>
+      <p>Sin filas ni vueltas: eliges día y hora, y un optómetra te atiende con calma, usando los equipos de diagnóstico más precisos de la ciudad. Lo demás &mdash; montura, fórmula, crédito &mdash; lo resolvemos juntos ese mismo día.</p>
       <div class="final-ctas">
-        <a class="btn-light" href="#">Agenda una consulta &rarr;</a>
-        <a class="btn-outline-light" href="#pilares">Seguir leyendo primero</a>
+        <a class="btn-light" href="#">Agenda tu cita &rarr;</a>
+        <a class="btn-outline-light" href="#porque">Ver por qué</a>
       </div>
     </div>
   </div>
