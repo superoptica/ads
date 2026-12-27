@@ -184,8 +184,18 @@ nav{
 .hero-points li{display:flex; align-items:center; gap:10px; font-size:16px; font-weight:600; color:#fff;}
 .hero-points .emoji{font-size:19px; line-height:1;}
 @media (max-width:720px){
-  .hero{background-position:85% 30%;}
-  .hero::before{background:linear-gradient(180deg, rgba(9,41,75,0.55) 0%, rgba(9,41,75,0.82) 55%, rgba(9,41,75,0.92) 100%);}
+  .hero{
+    min-height:92vh;
+    align-items:flex-end;
+    background-position:48% 14%;
+    padding-left:20px !important;
+    padding-right:20px;
+    padding-bottom:40px;
+  }
+  .hero::before{
+    background:linear-gradient(180deg, transparent 0%, transparent 44%, rgba(9,41,75,0.5) 62%, rgba(9,41,75,0.88) 82%, rgba(9,41,75,0.96) 100%);
+  }
+  .hero-content{max-width:100%;}
 }
 
 .hero-card{
