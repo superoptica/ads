@@ -22,24 +22,77 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Optometrist",
-  "name": "Súper Óptica",
-  "url": "https://superoptica.net/",
-  "description": "Centro de salud visual en Medellín: exámen visual con optómetras certificados, monturas modernas y crédito fácil para tus lentes.",
-  "areaServed": {
-    "@type": "City",
-    "name": "Medellín"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Calle 50 #46-49",
-    "addressLocality": "Medellín",
-    "addressCountry": "CO"
-  },
-  "telephone": "+57 604 3227693",
-  "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Exámen visual" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Lentes y monturas" } }
+  "@graph": [
+    {
+      "@type": "Optometrist",
+      "@id": "https://superoptica.net/#principal",
+      "name": "Súper Óptica",
+      "url": "https://superoptica.net/",
+      "description": "Centro de salud visual en Medellín y Bello: exámen visual con optómetras certificados, monturas modernas y crédito fácil para tus lentes.",
+      "areaServed": [
+        { "@type": "City", "name": "Medellín" },
+        { "@type": "City", "name": "Bello" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle 50 #46-55",
+        "addressLocality": "Medellín",
+        "addressCountry": "CO"
+      },
+      "telephone": "+57 604 3227693",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" }
+      ],
+      "makesOffer": [
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Exámen visual" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Lentes y monturas" } }
+      ]
+    },
+    {
+      "@type": "Optometrist",
+      "name": "Súper Óptica - Mall Visionarium",
+      "branchOf": { "@id": "https://superoptica.net/#principal" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Calle 50 #46-23, Mall Visionarium, Local 1", "addressLocality": "Medellín", "addressCountry": "CO" },
+      "telephone": "+57 604 3227693",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" }
+      ]
+    },
+    {
+      "@type": "Optometrist",
+      "name": "Súper Óptica - Edificio Furatena",
+      "branchOf": { "@id": "https://superoptica.net/#principal" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Calle 50 #46-32, Edificio Furatena", "addressLocality": "Medellín", "addressCountry": "CO" },
+      "telephone": "+57 604 3227693",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" }
+      ]
+    },
+    {
+      "@type": "Optometrist",
+      "name": "Súper Óptica - Junín",
+      "branchOf": { "@id": "https://superoptica.net/#principal" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Carrera 49 #48-66", "addressLocality": "Medellín", "addressCountry": "CO" },
+      "telephone": "+57 604 3227693",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" }
+      ]
+    },
+    {
+      "@type": "Optometrist",
+      "name": "Súper Óptica - Puerta del Norte, Bello",
+      "branchOf": { "@id": "https://superoptica.net/#principal" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Centro Comercial Puerta del Norte, Torre 2, Local 1118", "addressLocality": "Bello", "addressCountry": "CO" },
+      "telephone": "+57 604 3227693",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "19:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "18:00" }
+      ]
+    }
   ]
 }
 </script>
@@ -55,8 +108,13 @@
     },
     {
       "@type": "Question",
+      "name": "¿Cuánto cuesta el exámen visual en Súper Óptica?",
+      "acceptedAnswer": { "@type": "Answer", "text": "El exámen visual tiene un valor de $60.000. Si decides llevarte tus lentes con nosotros, va por cortesía de la casa: no pagas nada por el exámen." }
+    },
+    {
+      "@type": "Question",
       "name": "¿Puedo pagar mis lentes a crédito?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Sí, Súper Óptica ofrece crédito fácil para que puedas llevarte tus lentes el mismo día y pagarlos en cuotas." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Trabajamos con Agaval, CREDIDYA y Llévalo Ya, todos sin cuota inicial, para que te lleves tus lentes el mismo día y los pagues en cuotas." }
     },
     {
       "@type": "Question",
@@ -65,8 +123,13 @@
     },
     {
       "@type": "Question",
-      "name": "¿Dónde queda Súper Óptica en Medellín?",
-      "acceptedAnswer": { "@type": "Answer", "text": "En la Calle 50 #46-49, Medellín. También puedes llamar al (604) 322 7693." }
+      "name": "¿Dónde quedan las sedes de Súper Óptica?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Tenemos 5 sedes: 4 en el centro de Medellín (Calle 50 #46-23 Mall Visionarium local 1, Calle 50 #46-32 Edificio Furatena, Calle 50 #46-55 local principal y Carrera 49 #48-66 Junín) y 1 en Bello (Centro Comercial Puerta del Norte, Torre 2, local 1118). También puedes llamar al (604) 322 7693." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es el horario de atención de Súper Óptica?",
+      "acceptedAnswer": { "@type": "Answer", "text": "En las sedes del centro de Medellín atendemos de lunes a viernes de 8:00 a.m. a 6:30 p.m. y los sábados de 8:00 a.m. a 6:00 p.m., jornada continua (domingos cerrado). En la sede de Bello atendemos de lunes a sábado de 11:00 a.m. a 7:00 p.m. y domingos y festivos de 12:00 p.m. a 6:00 p.m., jornada continua." }
     }
   ]
 }
@@ -339,6 +402,7 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
       <ul class="hero-points">
         <li><span class="emoji">👩🏼‍⚕️</span> Exámen visual con expertos</li>
         <li><span class="emoji">🕶️</span> Lentes modernos con crédito fácil</li>
+        <li><span class="emoji">💳</span> Exámen $60.000 · cortesía si te llevas tus lentes</li>
       </ul>
       <div class="hero-ctas">
         <a class="btn-primary" href="https://wa.me/573205772505?text=Hola%2C%20quiero%20agendar%20un%20ex%C3%A1men%20visual" target="_blank" rel="noopener">Agenda tu cita &rarr;</a>
@@ -359,7 +423,7 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
     <div class="why-grid">
       <div class="why-card"><span class="why-num">01</span><div><h3>Diagnóstico computarizado</h3><p>Equipos de última generación miden tu fórmula con precisión milimétrica, no a ojo.</p></div></div>
       <div class="why-card"><span class="why-num">02</span><div><h3>Optómetras certificados</h3><p>Cada examen lo hace un profesional de la salud visual, no un vendedor de gafas.</p></div></div>
-      <div class="why-card"><span class="why-num">03</span><div><h3>Crédito fácil</h3><p>Llévate tus lentes nuevos el mismo día y págalos en cuotas, sin vueltas.</p></div></div>
+      <div class="why-card"><span class="why-num">03</span><div><h3>Crédito fácil</h3><p>Agaval, CREDIDYA o Llévalo Ya, sin cuota inicial: llévate tus lentes nuevos hoy y págalos en cuotas.</p></div></div>
       <div class="why-card"><span class="why-num">04</span><div><h3>Resultados claros</h3><p>Te explicamos tu fórmula y tus opciones en palabras simples, sin tecnicismos.</p></div></div>
       <div class="why-card"><span class="why-num">05</span><div><h3>Monturas modernas</h3><p>Moda y salud visual en un mismo lugar, con diseños para cada estilo.</p></div></div>
       <div class="why-card"><span class="why-num">06</span><div><h3>Agenda en 1 clic</h3><p>Eliges día y hora desde aquí mismo, sin llamadas ni filas.</p></div></div>
@@ -484,16 +548,24 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
         <p>Una valoración completa con equipos computarizados y un optómetra certificado, que determina tu fórmula exacta y revisa la salud general de tus ojos.</p>
       </div>
       <div class="faq-item">
+        <h3>¿Cuánto cuesta el exámen visual?</h3>
+        <p>El exámen visual tiene un valor de $60.000. Si decides llevarte tus lentes con nosotros, va por cortesía de la casa: no pagas nada por el exámen.</p>
+      </div>
+      <div class="faq-item">
         <h3>¿Puedo pagar mis lentes a crédito?</h3>
-        <p>Sí. Ofrecemos crédito fácil para que puedas llevarte tus lentes el mismo día y pagarlos en cuotas.</p>
+        <p>Sí. Trabajamos con Agaval, CREDIDYA y Llévalo Ya, todos sin cuota inicial, para que te lleves tus lentes el mismo día y los pagues en cuotas.</p>
       </div>
       <div class="faq-item">
         <h3>¿Cómo agendo una cita?</h3>
         <p>Desde esta misma página, en un clic: eliges el horario que te quede mejor y un optómetra te atiende en el centro visual.</p>
       </div>
       <div class="faq-item">
-        <h3>¿Dónde queda Súper Óptica en Medellín?</h3>
-        <p>Calle 50 #46-49, Medellín. También puedes llamarnos al (604) 322 7693.</p>
+        <h3>¿Dónde quedan las sedes de Súper Óptica?</h3>
+        <p>4 sedes en el centro de Medellín: Calle 50 #46-23 (Mall Visionarium, local 1), Calle 50 #46-32 (Edificio Furatena), Calle 50 #46-55 (local principal) y Carrera 49 #48-66 (Junín). Y 1 sede en Bello: Centro Comercial Puerta del Norte, Torre 2, local 1118. También puedes llamarnos al (604) 322 7693.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Cuál es el horario de atención?</h3>
+        <p>En el centro de Medellín: lunes a viernes 8:00 a.m. a 6:30 p.m. y sábados 8:00 a.m. a 6:00 p.m., jornada continua (domingo cerrado). En Bello: lunes a sábado 11:00 a.m. a 7:00 p.m. y domingos/festivos 12:00 p.m. a 6:00 p.m., jornada continua.</p>
       </div>
     </div>
   </div>
@@ -524,7 +596,7 @@ footer{border-top:1px solid var(--line); padding-block:32px;}
 <footer>
   <div class="wrap foot-inner">
     <div class="logo" style="font-size:16px;">súper<span>óptica</span></div>
-    <p>Calle 50 #46-49, Medellín · (604) 322 7693 · <a href="https://wa.me/573205772505" target="_blank" rel="noopener" style="color:inherit;">WhatsApp 320 577 2505</a></p>
+    <p>5 sedes en Medellín y Bello · (604) 322 7693 · <a href="https://wa.me/573205772505" target="_blank" rel="noopener" style="color:inherit;">WhatsApp 320 577 2505</a></p>
   </div>
 </footer>
 </body>
